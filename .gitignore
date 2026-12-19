@@ -1,0 +1,8 @@
+node_modules/
+dist/
+target/
+.idea/
+*.iml
+.env
+.aistudio/
+rbac-system/src/main/resources/application.properties
