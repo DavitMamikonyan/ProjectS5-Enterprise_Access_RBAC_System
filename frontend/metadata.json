@@ -1,0 +1,6 @@
+{
+  "name": "Access Control Console",
+  "description": "Role-based access control administration console for managing users, roles, permissions, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
